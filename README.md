@@ -102,16 +102,34 @@ const jatin = {
 
 ---
 
-## Build Flow
+## System Design Mindset
 
 ```mermaid
-flowchart LR
-  A[Idea] --> B[Product flow]
-  B --> C[UI design]
-  C --> D[API design]
-  D --> E[Database model]
-  E --> F[AI integration]
-  F --> G[Ship and improve]
+flowchart TD
+  A[User problem] --> B[Product requirements]
+  B --> C[UI and user flows]
+  C --> D[Frontend app]
+
+  D --> E[Authentication]
+  D --> F[API layer]
+  F --> G[Business logic]
+  G --> H[Database schema]
+  G --> I[External services]
+  G --> J[AI integration]
+
+  H --> K[PostgreSQL or MongoDB]
+  I --> L[Email, SMS, payments, storage]
+  J --> M[OpenAI or Gemini workflows]
+
+  G --> N[Background jobs]
+  N --> O[Cron, queues, automation]
+
+  F --> P[Validation and security]
+  P --> Q[Error handling]
+  Q --> R[Logs and monitoring]
+
+  R --> S[Deploy]
+  S --> T[Test, measure, improve]
 ```
 
 ---
